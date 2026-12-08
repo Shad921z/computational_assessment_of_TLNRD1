@@ -2,7 +2,7 @@
 
 **Author:** Shad Khan
 **Course:** BSc Life Sciences with Computer Applications, Jamia Millia Islamia, New Delhi
-**Project dates:** 
+**Project dates:** [ ]
 **Status:** [In progress]
 
 ---
