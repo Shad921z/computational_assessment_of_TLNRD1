@@ -9,9 +9,6 @@
 
 ## 1. Summary
 
-[2-3 sentences. What question did you ask, how did you approach it, and what was the main result? Write the final version at the end of the project.]
-
-Example structure: *This project uses public cancer, normal-tissue and protein-structure data to ask whether TLNRD1 is worth testing as a cancer drug target. It checks expression and survival, cancer cell dependency, differences between tumour and normal cells (including blood vessel cells), and whether the protein structure has a druggable pocket. Overall, the evidence [supports / partly supports / does not support] further lab testing.*
 
 ## 2. Background
 
